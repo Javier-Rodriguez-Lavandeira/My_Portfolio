@@ -525,8 +525,8 @@
     max-width: 90vw; max-height: 90vh; object-fit: contain;
   }
 
-  /* ── EDUCATION ── */
-  #education { background: var(--surface); }
+  /* ── EXPERIENCE & EDUCATION ── */
+  #experience, #education { background: var(--surface); }
   .edu-list { display: flex; flex-direction: column; gap: 0; }
   .edu-item {
     display: grid; grid-template-columns: 200px 1fr auto;
@@ -697,6 +697,7 @@
   <div class="nav-logo">JRL<span style="color:var(--muted)">.</span></div>
   <div class="nav-links">
     <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
     <a href="#education">Education</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
@@ -770,6 +771,36 @@
   <div id="projects-empty" class="projects-empty" hidden>
     <p class="projects-empty-text">No projects match all selected flags.</p>
     <button id="empty-reset" class="hero-cta" type="button">Reset filters</button>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <p class="section-label">Work history</p>
+  <h2 class="section-title">Experience</h2>
+
+  <div class="edu-list">
+
+    <div class="edu-item">
+      <div class="edu-year">May — Aug 2026</div>
+      <div>
+        <div class="edu-degree ph">XR Developer</div>
+        <div class="edu-school ph">Play Well For Life, London</div>
+        <div class="edu-detail ph">Worked on mobile Augmented Reality development in Unity using C# with ARFoundation and ARCore. Designed and built tutorial and onboarding flows, developed a modular audio controller, and implemented multiplayer sessions with Unity Netcode and Relay to synchronise shared AR objects between players.</div>
+      </div>
+      <div class="edu-badge ph">Mobile AR</div>
+    </div>
+
+    <div class="edu-item">
+      <div class="edu-year">Feb — May 2024</div>
+      <div>
+        <div class="edu-degree ph">Software Engineer Intern</div>
+        <div class="edu-school ph">XR Department, ITG, A Coruña</div>
+        <div class="edu-detail ph">Built a reusable Android voice assistant in Kotlin and developed an Augmented Reality tracking application for Vuzix Blade 2 smart glasses in Java, working in Android Studio with Bluetooth Low Energy (BLE) integration and custom UI overlays.</div>
+      </div>
+      <div class="edu-badge ph">Internship</div>
+    </div>
+
   </div>
 </section>
 
